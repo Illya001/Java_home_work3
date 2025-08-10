@@ -1,0 +1,10 @@
+package java_hw_6_2_2;
+
+public interface TextProcessor {
+    String process(String text);
+
+    default String removeDigits(String text) {
+        // Видаляємо всі крапки ('.')
+        return text.replace(".", "");
+    }
+}
